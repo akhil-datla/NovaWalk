@@ -1,0 +1,3 @@
+name: novawalk
+description: Runs the NovaWalk policy on a NovaQ quadruped.
+version: 0.2.0

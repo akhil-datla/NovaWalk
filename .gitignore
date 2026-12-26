@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+MUJOCO_LOG.TXT
+policies/new/
+training_photos/
+robot_app/python/novawalk/
+robot_app/python/assets/
+robot_app/python/policies/
+robot_app/python/run_on_robot.py
+media/web/
+media/videos/00_trailer_first_version.mp4

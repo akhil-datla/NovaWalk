@@ -1,0 +1,5 @@
+# Everything you need to run, test and film the robot. No GPU required.
+mujoco==4.2.0
+numpy>=1.26
+pillow>=10
+matplotlib>=3.8

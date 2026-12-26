@@ -1,0 +1,19 @@
+{
+  "frequency": 1.5975,
+  "stride": 0.4613,
+  "duty": 0.6414,
+  "lift": 0.8456,
+  "knee": 0.7614,
+  "hip_front": 0.4608,
+  "hip_back": 0.8265,
+  "turn_gain": 1.5217,
+  "hold": 0.664,
+  "duck_knee": 1.0127,
+  "duck_lift": 0.7369,
+  "duck_near": 0.8044,
+  "wall_gain": 0.6692,
+  "wall_near": 0.812,
+  "wall_slow": 0.3348,
+  "edge_gain": 0.9302,
+  "lean": -0.8418
+}

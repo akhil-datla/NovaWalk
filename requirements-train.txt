@@ -1,0 +1,5 @@
+# Only for training, on a computer with an NVIDIA GPU (Google Colab is the easy way).
+mujoco==4.2.0
+mujoco-mjx[warp]==4.2.0
+mujoco-warp==4.2.0
+optax>=0.2
